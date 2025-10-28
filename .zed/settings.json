@@ -1,0 +1,10 @@
+{
+  "auto_install_extensions": {
+    "erlang": true
+  },
+  "languages": {
+    "Erlang": {
+      "language_servers": ["elp"]
+    }
+  }
+}
